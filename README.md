@@ -44,7 +44,7 @@ setup:    [arch linux, hyprland, neovim, kitty]
 ## Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=joshuachen6&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=joshuachen6&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b27&rank_icon=github" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com/?user=joshuachen6&theme=tokyonight&hide_border=true&background=1a1b27" alt="GitHub streak" />
 </div>
 
